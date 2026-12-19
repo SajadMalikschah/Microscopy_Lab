@@ -1,0 +1,66 @@
+{
+  "threshold": 0.45,
+  "leaves": 31,
+  "iterations": 300,
+  "candidate_z": 3.0,
+  "val_scores": {
+    "lenient_recall": 0.7582,
+    "lenient_precision": 0.7496,
+    "lenient_f1": 0.7539,
+    "strict_recall": 0.7506,
+    "strict_precision": 0.6633,
+    "strict_f1": 0.7043
+  },
+  "merge_gap": 8,
+  "val_scores_after_merge": {
+    "strict_f1": 0.722,
+    "strict_recall": 0.71,
+    "strict_precision": 0.734,
+    "lenient_f1": 0.734,
+    "count_error_per_image": 1.86
+  },
+  "test_report": {
+    "old_rules": {
+      "lenient_recall": 0.722,
+      "lenient_precision": 0.675,
+      "lenient_f1": 0.698,
+      "strict_recall": 0.713,
+      "strict_precision": 0.52,
+      "strict_f1": 0.602,
+      "count_error_per_image": 4.78
+    },
+    "new_classifier": {
+      "lenient_recall": 0.681,
+      "lenient_precision": 0.81,
+      "lenient_f1": 0.74,
+      "strict_recall": 0.659,
+      "strict_precision": 0.798,
+      "strict_f1": 0.722,
+      "count_error_per_image": 2.51
+    }
+  },
+  "background_reference": {
+    "mean": [
+      56.05256271362305,
+      6.333768844604492,
+      20.45040512084961
+    ],
+    "inverse_covariance": [
+      [
+        0.06941995062841769,
+        -0.00798942578957303,
+        -0.01078056445062854
+      ],
+      [
+        -0.00798942578957303,
+        0.01634235708354986,
+        0.006729358334086367
+      ],
+      [
+        -0.010780564450628548,
+        0.0067293583340863675,
+        0.00806634759964665
+      ]
+    ]
+  }
+}

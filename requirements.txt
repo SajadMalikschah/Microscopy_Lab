@@ -1,0 +1,21 @@
+# Microscopy Lab: packages needed to run code.ipynb
+# Install with:  python -m pip install -r requirements.txt
+
+# Notebook
+jupyterlab>=4.0
+ipykernel>=6.0
+ipywidgets>=8.0          # image picker, gallery and Save button (needs 8+ for Accordion titles)
+
+# Image analysis
+numpy>=2.0
+scipy>=1.11
+scikit-image>=0.22       # thresholds, shape measurements
+tifffile>=2023.1         # reading .tif / .tiff images
+pillow>=10.0             # reading .jpg / .png, drawing saved boxes
+matplotlib>=3.8
+pandas>=2.0              # saving result tables (.csv)
+
+# Trained detector model: must match the version it was trained with,
+# otherwise bacillus_model.joblib may fail to load or behave differently.
+scikit-learn==1.9.1
+joblib>=1.3
